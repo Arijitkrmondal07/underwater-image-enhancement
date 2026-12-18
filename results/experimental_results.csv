@@ -1,0 +1,61 @@
+Image,Technique,UCIQE Score,Processing Time (ms)
+ph1.jpg,Original Image,31.184128,0
+ph1.jpg,White Balance,31.049032,26.67
+ph1.jpg,CLAHE,31.185656,3.31
+ph1.jpg,Gamma Correction,31.045057,4.73
+ph1.jpg,Noise Reduction,29.649271,24.81
+ph1.jpg,AquaVision Combined,29.142937,47.76
+ph10.avif,Original Image,32.486301,0
+ph10.avif,White Balance,31.867735,265.83
+ph10.avif,CLAHE,32.39069,107.07
+ph10.avif,Gamma Correction,32.43589,119.94
+ph10.avif,Noise Reduction,32.327648,277.05
+ph10.avif,AquaVision Combined,31.630316,749.72
+ph2.webp,Original Image,28.888779,0
+ph2.webp,White Balance,27.70261,15.66
+ph2.webp,CLAHE,28.853231,11.0
+ph2.webp,Gamma Correction,28.737589,26.13
+ph2.webp,Noise Reduction,28.880232,34.37
+ph2.webp,AquaVision Combined,28.509295,83.42
+ph3.jpg,Original Image,32.916344,0
+ph3.jpg,White Balance,32.001064,6.51
+ph3.jpg,CLAHE,32.781403,3.64
+ph3.jpg,Gamma Correction,32.829575,4.23
+ph3.jpg,Noise Reduction,32.30896,29.09
+ph3.jpg,AquaVision Combined,31.216158,44.22
+ph4.jpg,Original Image,37.423763,0
+ph4.jpg,White Balance,36.734356,179.07
+ph4.jpg,CLAHE,37.070023,51.88
+ph4.jpg,Gamma Correction,37.094238,97.16
+ph4.jpg,Noise Reduction,36.43026,210.82
+ph4.jpg,AquaVision Combined,35.407784,486.87
+ph5.jpg,Original Image,39.175205,0
+ph5.jpg,White Balance,37.8321,110.29
+ph5.jpg,CLAHE,38.997532,57.49
+ph5.jpg,Gamma Correction,38.808807,76.76
+ph5.jpg,Noise Reduction,38.678154,254.65
+ph5.jpg,AquaVision Combined,37.251675,469.15
+ph6.jpg,Original Image,29.228331,0
+ph6.jpg,White Balance,28.332798,692.09
+ph6.jpg,CLAHE,32.766605,217.62
+ph6.jpg,Gamma Correction,28.75145,247.54
+ph6.jpg,Noise Reduction,28.080122,656.16
+ph6.jpg,AquaVision Combined,31.928223,1414.86
+ph7.jpg,Original Image,33.966064,0
+ph7.jpg,White Balance,32.759346,11.28
+ph7.jpg,CLAHE,33.644093,3.29
+ph7.jpg,Gamma Correction,33.944031,4.09
+ph7.jpg,Noise Reduction,33.040764,26.04
+ph7.jpg,AquaVision Combined,31.793201,40.43
+ph8.webp,Original Image,33.638336,0
+ph8.webp,White Balance,33.196869,13.98
+ph8.webp,CLAHE,33.507721,5.72
+ph8.webp,Gamma Correction,33.560383,6.91
+ph8.webp,Noise Reduction,32.703876,40.37
+ph8.webp,AquaVision Combined,32.429207,61.93
+ph9.jpg,Original Image,32.60865,0
+ph9.jpg,White Balance,31.368063,67.65
+ph9.jpg,CLAHE,32.439831,14.11
+ph9.jpg,Gamma Correction,32.501293,28.41
+ph9.jpg,Noise Reduction,32.014332,63.96
+ph9.jpg,AquaVision Combined,31.460169,173.37

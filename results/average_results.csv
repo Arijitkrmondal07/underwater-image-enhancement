@@ -1,0 +1,7 @@
+Technique,Average UCIQE,Average Processing Time (ms)
+Original Image,33.15159,0.0
+White Balance,32.284397,138.9
+CLAHE,33.363679,47.51
+Gamma Correction,32.970831,61.59
+Noise Reduction,32.411362,161.73
+AquaVision Combined,32.076897,357.17
